@@ -11,5 +11,16 @@
     "@std/assert": "jsr:@std/assert@^1.0.19",
     "owlelia": "npm:owlelia@0.50.2"
   },
-  "minimumDependencyAge": 1440
+  "minimumDependencyAge": 1440,
+  "publish": {
+    "exclude": [
+      ".github/",
+      ".releaserc.mjs",
+      "hooks/",
+      "mise.toml",
+      "deno.lock",
+      "**/*.test.ts",
+      "tests/"
+    ]
+  }
 }
